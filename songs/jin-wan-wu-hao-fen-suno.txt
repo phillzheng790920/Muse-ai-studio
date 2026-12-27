@@ -1,0 +1,105 @@
+Title / 歌名
+今晚唔好瞓（舊名：今晚全城熱爆）
+
+Style / 曲風 Prompt（貼去 Suno Style 欄）
+Cantonese dance pop, modern Hong Kong pop, 122 BPM, four-on-the-floor kick, punchy electronic drums, claps, bright synths, funky bass, catchy hook, female vocal, energetic, club, summer night, singalong chorus, Cantonese lyrics, no slow ballad
+
+Lyrics / 歌詞（貼去 Suno Lyrics 欄，開 Custom Mode）
+[Intro]
+喂，今晚去邊？
+
+[Verse]
+日日對住個mon
+攰到眼都矇
+咖啡凍咗都未飲
+心入面得一個夢
+朝九晚六捱咗五日
+星期五終於到
+快啲換衫化個妝
+今晚一定要出動
+
+[Pre-Chorus]
+出咗街口風都暖
+成條街都係人
+心跳跟住節拍跳
+今晚唔可以遲到
+
+[Chorus]
+今晚全城熱爆
+今晚全城熱爆
+燈光一開就跳
+唔好話你唔到
+青春唔等你老
+今晚唔出街就蝕底
+喂，你喺邊
+我喺出面
+熱爆熱爆
+雙手向上一推
+今晚全城熱爆
+今晚唔玩就蝕底
+
+[Verse 2]
+蘭桂坊燈光閃到眼花
+旺角街頭人山人海呀
+尖沙咀海風吹住我哋
+食嘢飲嘢唱K唔好停
+手機舉高影低呢一晚
+IG限時動態即刻出
+朋友個個都喺晒度
+今晚邊個唔到就蝕底
+
+[Pre-Chorus]
+音樂越嚟越大聲
+心跳越嚟越快
+成個舞池都等緊
+今晚唔可以遲到
+
+[Chorus]
+今晚全城熱爆
+今晚全城熱爆
+燈光一開就跳
+唔好話你唔到
+青春唔等你老
+今晚唔出街就蝕底
+喂，你喺邊
+我喺出面
+熱爆熱爆
+雙手向上一推
+今晚全城熱爆
+今晚唔玩就蝕底
+
+[Bridge]
+停一停，聽一聽
+全城嘅心跳同一個聲
+唔好諗聽日有幾攰
+今晚就係屬於我哋
+大聲啲，再大聲啲
+把手舉高一齊嗌
+今晚全城熱爆
+
+[Final Chorus]
+今晚全城熱爆
+今晚全城熱爆
+燈光一開就跳
+唔好話你唔到
+青春唔等你老
+今晚唔出街就蝕底
+喂，你喺邊
+我喺出面
+熱爆熱爆
+雙手向上一推
+今晚全城熱爆
+今晚全城熱爆
+唔好走，唔好走
+今晚我哋玩到天光
+
+[Outro]
+今晚全城熱爆
+
+點用
+1. 開 Suno，撳 Create，開 Custom Mode
+2. Title 填：今晚全城熱爆
+3. Style 貼上面嗰段英文 prompt
+4. Lyrics 貼上面成段歌詞，連 [Verse] [Chorus] 啲標籤一齊貼
+5. 撳 Create，Suno 會一次出兩個版本，揀好聽嗰個，唔好聽就再撳多幾次
+小貼士：如果廣東話咬字唔準，喺 Style 加 Cantonese pronunciation, Hong Kong accent；想男聲就將 female vocal 改做 male vocal。
